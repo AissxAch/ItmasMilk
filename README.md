@@ -57,12 +57,11 @@ This pluridisciplinary project was developed under the supervision of **Dr. Ahce
 ## 🛠️ Technology Stack
 
 ```mermaid
-graph TD
-    User([Farm Operator / Veterinarian]) -->|HTTPS / UI Interactivity| WebApp[Laravel Web App - MVC]
-    WebApp -->|SQL Queries| DB[(MySQL 8.0 Database)]
-    WebApp -->|REST POST JSON| MLService[Flask ML Microservice]
-    MLService -->|Load Model| SerModel[Serialized ML Model]
-    MLService -->|Return yield_kg JSON| WebApp
+graph LR
+    User[Farm Operator / Veterinarian] --> WebApp[Laravel Web App - MVC]
+    WebApp --> DB[MySQL 8.0 Database]
+    WebApp --> MLService[Flask ML Microservice]
+    MLService --> SerModel[Serialized ML Model]
 ```
 
 ### Web Application Layer
